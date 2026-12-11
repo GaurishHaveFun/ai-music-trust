@@ -1,4 +1,4 @@
-# ai-music-trust
+# Ai-Music-Trust
 
 A two-stage trust and safety pipeline for AI-generated music, built on Spotify's platform.
 
